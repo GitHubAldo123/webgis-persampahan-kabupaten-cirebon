@@ -1,0 +1,6 @@
+{
+  "name": "WebGIS Persampahan Kabupaten Cirebon",
+  "description": "Pemetaan pola (NNA) dan konsentrasi (KDE) persebaran fasilitas persampahan berbasis Leaflet.js untuk Dinas Lingkungan Hidup Kabupaten Cirebon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
